@@ -1,0 +1,132 @@
+body{
+    background-image: url(space2.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+
+
+    
+    
+    
+}
+.sidebar{
+    background-color: rgb(218, 214, 236);
+    width: 100px;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    
+}
+.navbar{
+     background-color: rgb(255, 255, 255);
+     border-bottom: solid rgba(185, 173, 201, 0.562);
+    width: 100%;
+    height: 75px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 100;
+}
+h1{
+    font-size: 50px;
+    margin-top:0px;
+    text-align: center;
+    font-family: Oswald;
+    color: rgb(34, 34, 94);
+}
+.ss{
+    display: flex;
+    width: 1500px;
+    height: 500px;
+    position: relative;
+    justify-content: center;
+    margin-top:0px;
+    
+    align-items: center;
+    transition-property: margin-top;
+    transition-timing-function: ease-in;
+    transition-duration: 1s;
+
+    @media (max-width)
+
+   
+
+}
+a{
+    color: black;
+    position: fixed;
+    margin-top: 100px;
+    text-decoration: none;
+    font-family: Oswald;
+    font-size: larger;
+    left: 5px;
+}
+a:hover , .nasa:hover , .spacex:hover , .isro:hover{
+    color: rgb(34, 35, 90);
+    position: fixed;
+    text-decoration: none;
+    font-family: Oswald;
+    font-size: 20px;
+    left: 5px;
+
+}
+.nasa{
+     color: black;
+    position: fixed;
+    margin-top: 150px;
+    text-decoration: none;
+    font-family: Oswald;
+    font-size: larger;
+    left: 5px;
+}
+.spacex{
+     color: black;
+    position: fixed;
+    margin-top: 200px;
+    text-decoration: none;
+    font-family: Oswald;
+    font-size: larger;
+    left: 5px;
+}
+.isro{
+     color: black;
+    position: fixed;
+    margin-top: 250px;
+    text-decoration: none;
+    font-family: Oswald;
+    font-size: larger;
+    left: 5px;
+}
+.ss:active {
+    position: absolute;
+    margin-top: 500px;         
+    
+
+}
+.card{
+    top:130px;
+    margin-left: 25%;
+    position: fixed;
+    height: 290px;
+    width: 800px;
+    background-color: rgba(0, 0, 0, 0.61);
+    border-radius: 40px;
+    align-items: center;
+    opacity: 0;
+    transition-property: opacity;
+    transition-timing-function: ease-in;
+    transition-duration: 1s;
+}
+p{
+    color: rgba(245, 245, 245, 0.829);
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+   
+    
+}
+.card:hover{
+   opacity: 1;
+}
+
